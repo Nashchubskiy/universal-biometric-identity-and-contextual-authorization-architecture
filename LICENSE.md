@@ -1,0 +1,1 @@
+© 2026 Oleg Nashchubskiy Petrechenko. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). When sharing or adapting the work, credit the author, link to the license and indicate any changes.
